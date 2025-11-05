@@ -2,6 +2,10 @@
   "name": "famepoints-contracts",
   "description": "FamePoints smart contracts using FHEVM",
   "version": "0.1.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kamolybokul/Fame-Points.git"
+  },
   "engines": {
     "node": ">=20",
     "npm": ">=7.0.0"
