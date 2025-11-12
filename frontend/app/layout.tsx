@@ -5,6 +5,7 @@ import { Providers } from "./providers";
 export const metadata: Metadata = {
   title: "FamePoints - Encrypted Reputation System",
   description: "Privacy-preserving on-chain reputation system using Zama FHEVM",
+  keywords: ["FHEVM", "encryption", "reputation", "blockchain", "privacy"],
 };
 
 export default async function RootLayout({
